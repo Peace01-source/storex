@@ -1,16 +1,29 @@
-# storex
+# StoreX — Smart Inventory & Store Management App
 
-A new Flutter project.
+**Author:** PrimeX  
+**Repo:** https://github.com/Peace01-source/storex  
+**Deadline:** Wednesday, 29 October 2025, 11:59 PM (GMT +1, Nigerian Time)
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📎 Important Links
+- **GitHub Repo:** https://github.com/Peace01-source/storex  
+- **Release APK:** https://github.com/Peace01-source/storex/releases/download/v1.0.0/app-release.apk  
+- **Demo Video (2–4 min):** _[Insert your demo video link here]_  
+- **Submission Link:** _[Insert your submission form link here]_
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ✅ App Overview
+StoreX is a local **inventory and store management app** designed to help small business owners track and manage their products efficiently.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### ✨ Features
+- Add products (name, quantity, price, category, and photo via camera/gallery)  
+- View product list with category display  
+- Edit product details  
+- Delete products (with confirmation)  
+- Local storage using SQLite (`sqflite` package)
+
+---
+
+## 📁 Folder Structure
